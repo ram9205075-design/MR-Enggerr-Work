@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - MR Engineering Works</title>
+    <meta name="description" content="Admin panel for MR Engineering Works website management">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/admin/admin.css">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal active">
+        <div class="modal-content">
+            <div class="login-container">
+                <div class="login-header">
+                    <h2><i class="fas fa-shield-alt"></i> Admin Login</h2>
+                    <p>Access your admin panel</p>
+                </div>
+                <form id="login-form" class="login-form">
+                    <div class="form-group">
+                        <input type="text" id="admin-username" placeholder="Username" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" id="admin-password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="btn-primary">
+                        <i class="fas fa-sign-in-alt"></i> Login
+                    </button>
+                </form>
+                <div id="login-message" class="message"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Admin Dashboard -->
+    <div id="admin-dashboard" class="dashboard" style="display: none;">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3><i class="fas fa-cog"></i> Admin Panel</h3>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="nav-item active" data-tab="dashboard">
+                        <a href="#"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+                    </li>
+                    <li class="nav-item" data-tab="products">
+                        <a href="#"><i class="fas fa-box"></i> Products</a>
+                    </li>
+                    <li class="nav-item" data-tab="settings">
+                        <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                    </li>
+                    <li class="nav-item" data-tab="enquiries">
+                        <a href="#"><i class="fas fa-envelope"></i> Enquiries</a>
+                    </li>
+                    <li class="nav-item logout-item">
+                        <a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Dashboard Tab -->
+            <div id="dashboard-tab" class="tab-content active">
+                <div class="tab-header">
+                    <h1><i class="fas fa-tachometer-alt"></i> Dashboard</h1>
+                    <p>Overview of your website performance</p>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-box"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="total-products">0</h3>
+                            <p>Total Products</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="total-enquiries">0</h3>
+                            <p>Total Enquiries</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="whatsapp-clicks">0</h3>
+                            <p>WhatsApp Orders</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recent-activity">
+                    <h2>Recent Enquiries</h2>
+                    <div id="recent-enquiries-list" class="activity-list">
+                        <!-- Recent enquiries will be loaded here -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Products Tab -->
+            <div id="products-tab" class="tab-content">
+                <div class="tab-header">
+                    <h1><i class="fas fa-box"></i> Product Management</h1>
+                    <p>Manage your product catalog</p>
+                </div>
+
+                <div class="actions-bar">
+                    <button class="btn-primary" id="add-product-btn">
+                        <i class="fas fa-plus"></i> Add Product
+                    </button>
+                </div>
+
+                <div id="products-list" class="products-grid">
+                    <!-- Products will be loaded here -->
+                </div>
+            </div>
+
+            <!-- Settings Tab -->
+            <div id="settings-tab" class="tab-content">
+                <div class="tab-header">
+                    <h1><i class="fas fa-cog"></i> Website Settings</h1>
+                    <p>Configure your website settings</p>
+                </div>
+
+                <form id="settings-form" class="settings-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="company-name">Company Name</label>
+                            <input type="text" id="company-name" name="companyName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="tagline">Tagline</label>
+                            <input type="text" id="tagline" name="tagline" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Address</label>
+                            <textarea id="address" name="address" rows="3" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="whatsapp-number">WhatsApp Number</label>
+                            <input type="tel" id="whatsapp-number" name="whatsappNumber" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="about-content">About Content</label>
+                            <textarea id="about-content" name="aboutContent" rows="6"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="default-order-message">Default Order Message</label>
+                            <textarea id="default-order-message" name="defaultOrderMessage" rows="4"></textarea>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-save"></i> Save Settings
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Enquiries Tab -->
+            <div id="enquiries-tab" class="tab-content">
+                <div class="tab-header">
+                    <h1><i class="fas fa-envelope"></i> Enquiries</h1>
+                    <p>Manage customer inquiries and messages</p>
+                </div>
+
+                <div class="enquiries-list" id="enquiries-list">
+                    <!-- Enquiries will be loaded here -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Product Modal -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content modal-lg">
+            <div class="modal-header">
+                <h3 id="product-modal-title">Add Product</h3>
+                <button class="close-btn" id="close-product-modal">&times;</button>
+            </div>
+            <form id="product-form" class="product-form">
+                <input type="hidden" id="product-id">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="product-name">Product Name</label>
+                        <input type="text" id="product-name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="product-price">Price Range</label>
+                        <input type="text" id="product-price" name="priceRange" placeholder="e.g., ₹50 - ₹500" required>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="product-description">Description</label>
+                        <textarea id="product-description" name="description" rows="4" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="product-image">Product Image</label>
+                        <input type="file" id="product-image" name="image" accept="image/*">
+                        <small>Recommended size: 400x300px</small>
+                    </div>
+                    <div class="form-group">
+                        <div id="image-preview" class="image-preview" style="display: none;">
+                            <img id="preview-img" src="" alt="Preview">
+                            <button type="button" class="btn-remove" id="remove-image">Remove Image</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" id="cancel-product-btn">Cancel</button>
+                    <button type="submit" class="btn-primary">
+                        <i class="fas fa-save"></i> <span id="product-form-btn-text">Save Product</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="/admin/admin.js"></script>
+</body>
+</html>

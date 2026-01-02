@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products - MR Engineering Works</title>
+    <meta name="description" content="Browse our range of high-quality metal engineering products including pipe nipples, custom machined parts, and industrial components.">
+    <meta name="keywords" content="metal products, pipe nipples, machined parts, industrial components, metal manufacturing">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/css/style.css">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <h1>MR Engineering Works</h1>
+                <span>Precision Metal Manufacturing</span>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/products" class="active">Products</a></li>
+                    <li><a href="/about">About Us</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Products Hero Section -->
+        <section class="hero" style="background: linear-gradient(rgba(26, 54, 93, 0.9), rgba(26, 54, 93, 0.9)), url('/images/products-hero.jpg') center/cover no-repeat;">
+            <div class="hero-content">
+                <h1>Our Product Range</h1>
+                <p>High-quality metal engineering products designed for industrial excellence</p>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Products</h2>
+                    <p>Explore our range of precision-engineered metal products</p>
+                </div>
+                
+                <!-- Products Grid -->
+                <div id="products-grid" class="products-grid">
+                    <!-- Products will be loaded here via JavaScript -->
+                    <div class="loading">
+                        <div class="spinner"></div>
+                        <p>Loading products...</p>
+                    </div>
+                </div>
+                
+                <!-- Empty State -->
+                <div id="empty-state" class="text-center" style="display: none;">
+                    <i class="fas fa-box-open" style="font-size: 4rem; color: #ccc; margin-bottom: 1rem;"></i>
+                    <h3>No Products Available</h3>
+                    <p>We're currently updating our product catalog. Please check back soon!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Categories Section -->
+        <section class="section" style="background-color: #f0f4f8;">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Product Categories</h2>
+                </div>
+                <div class="features" style="grid-template-columns: repeat(3, 1fr); gap: 2rem;">
+                    <div class="feature-item" style="text-align: center;">
+                        <i class="fas fa-pipe" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                        <h4>Metal Pipe Nipples</h4>
+                        <p>High-quality pipe nipples in various sizes and materials for industrial applications.</p>
+                    </div>
+                    <div class="feature-item" style="text-align: center;">
+                        <i class="fas fa-cogs" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                        <h4>Custom Machined Parts</h4>
+                        <p>Precision machined components tailored to your specific requirements and specifications.</p>
+                    </div>
+                    <div class="feature-item" style="text-align: center;">
+                        <i class="fas fa-industry" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                        <h4>Industrial Components</h4>
+                        <p>Durable metal components designed for heavy-duty industrial applications.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Ready to Order?</h2>
+                    <p>Get in touch with us for custom quotes and bulk orders</p>
+                </div>
+                <div style="text-align: center;">
+                    <a href="#" class="btn" style="margin-right: 1rem;" onclick="window.MREngineering.initiateWhatsAppOrder()">
+                        <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                    </a>
+                    <a href="/contact" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i> Contact Us
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>MR Engineering Works</h3>
+                <p>Your trusted partner for precision metal engineering solutions. Quality, reliability, and service guaranteed.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <div class="footer-links">
+                    <a href="/">Home</a>
+                    <a href="/products">Products</a>
+                    <a href="/about">About Us</a>
+                    <a href="/contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span id="footer-address">123 Industrial Area, Mumbai</span></p>
+                <p><i class="fas fa-phone"></i> <span id="footer-phone">+91 98765 43210</span></p>
+                <p><i class="fas fa-envelope"></i> info@mrengineeringworks.com</p>
+            </div>
+        </div>
+        <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.2);">
+            <p>&copy; 2024 MR Engineering Works. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="#" class="whatsapp-btn" title="Order on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="/js/main.js"></script>
+    <script>
+        // Load all products
+        document.addEventListener('DOMContentLoaded', loadAllProducts);
+
+        async function loadAllProducts() {
+            try {
+                const response = await fetch('/api/products');
+                if (response.ok) {
+                    const products = await response.json();
+                    const container = document.getElementById('products-grid');
+                    const emptyState = document.getElementById('empty-state');
+                    
+                    if (products.length > 0) {
+                        container.innerHTML = products.map(product => `
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="/uploads/${product.image}" alt="${product.name}" onerror="this.parentElement.style.background='#f0f0f0'; this.parentElement.innerHTML='<i class=\'fas fa-image\' style=\'font-size: 3rem; color: #ccc;\'></i><p style=\'margin-top: 1rem; color: #666;\'>Image not available</p>';">
+                                </div>
+                                <div class="product-content">
+                                    <h3 class="product-title">${product.name}</h3>
+                                    <div class="product-price">${product.priceRange}</div>
+                                    <p class="product-description">${product.description}</p>
+                                    <div class="product-actions">
+                                        <button class="btn" onclick="window.MREngineering.initiateWhatsAppOrder('${product.name.replace(/'/g, "\\'")}')">
+                                            <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                                        </button>
+                                        <button class="btn btn-secondary" onclick="window.MREngineering.initiateWhatsAppOrder('${product.name.replace(/'/g, "\\'")}')">
+                                            <i class="fas fa-info-circle"></i> Get Quote
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        `).join('');
+                        emptyState.style.display = 'none';
+                    } else {
+                        container.style.display = 'none';
+                        emptyState.style.display = 'block';
+                    }
+                }
+            } catch (error) {
+                console.error('Error loading products:', error);
+                document.getElementById('products-grid').innerHTML = '<p style="text-align: center; color: red;">Error loading products. Please try again later.</p>';
+            }
+        }
+
+        // Update footer contact information from settings
+        async function updateFooterContactInfo() {
+            try {
+                const settings = JSON.parse(localStorage.getItem('settings') || '{}');
+                
+                // Update footer address
+                const footerAddress = document.getElementById('footer-address');
+                if (footerAddress && settings.address) {
+                    footerAddress.textContent = settings.address;
+                }
+
+                // Update footer phone
+                const footerPhone = document.getElementById('footer-phone');
+                if (footerPhone && settings.phone) {
+                    footerPhone.textContent = settings.phone;
+                }
+            } catch (error) {
+                console.error('Error updating footer contact info:', error);
+            }
+        }
+
+        // Call updateFooterContactInfo after settings are loaded
+        document.addEventListener('DOMContentLoaded', updateFooterContactInfo);
+    </script>
+</body>
+</html>

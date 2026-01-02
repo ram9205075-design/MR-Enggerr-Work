@@ -1,0 +1,10 @@
+{
+  "companyName": "MR Engineering Works",
+  "tagline": "Precision Metal Manufacturing",
+  "address": "123 Industrial Area, Mumbai, Maharashtra 400001",
+  "phone": "+91 98765 43210",
+  "whatsappNumber": "919876543210",
+  "aboutContent": "MR Engineering Works is a leading manufacturer and supplier of high-quality metal engineering products. We specialize in custom machined parts, metal pipe nipples, and industrial components. Our state-of-the-art manufacturing facility ensures precision and quality in every product we deliver.",
+  "defaultOrderMessage": "Hello MR Engineering Works,\n\nI want to order the following product:\n\nProduct Name:\nQuantity:\nCustom Requirement (if any):",
+  "createdAt": "2026-01-02T17:26:07.106Z"
+}

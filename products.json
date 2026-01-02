@@ -1,0 +1,26 @@
+[
+  {
+    "id": "4093fd1f-c212-44b1-93c1-e76de5b54a61",
+    "name": "Metal Pipe Nipples",
+    "description": "High-quality metal pipe nipples for industrial applications. Available in various sizes and materials.",
+    "priceRange": "₹50 - ₹500",
+    "image": "pipe-nipples.jpg",
+    "createdAt": "2026-01-02T17:26:07.105Z"
+  },
+  {
+    "id": "14866497-00ad-4524-aab7-856c7c48203c",
+    "name": "Custom Machined Parts",
+    "description": "Precision machined metal components tailored to your specifications.",
+    "priceRange": "₹100 - ₹2000",
+    "image": "machined-parts.jpg",
+    "createdAt": "2026-01-02T17:26:07.106Z"
+  },
+  {
+    "id": "dfbd17f8-f566-4c5a-9998-15134f69ea6e",
+    "name": "Industrial Components",
+    "description": "Durable industrial metal components for heavy-duty applications.",
+    "priceRange": "₹200 - ₹5000",
+    "image": "industrial-components.jpg",
+    "createdAt": "2026-01-02T17:26:07.106Z"
+  }
+]

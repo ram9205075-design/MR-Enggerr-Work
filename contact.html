@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - MR Engineering Works</title>
+    <meta name="description" content="Get in touch with MR Engineering Works for inquiries about our metal engineering products and services.">
+    <meta name="keywords" content="contact us, metal manufacturing, engineering products, inquiry form">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/css/style.css">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <h1>MR Engineering Works</h1>
+                <span>Precision Metal Manufacturing</span>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/products">Products</a></li>
+                    <li><a href="/about">About Us</a></li>
+                    <li><a href="/contact" class="active">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Contact Hero Section -->
+        <section class="hero" style="background: linear-gradient(rgba(26, 54, 93, 0.85), rgba(26, 54, 93, 0.85)), url('/images/contact-hero.jpg') center/cover no-repeat;">
+            <div class="hero-content">
+                <h1>Get In Touch</h1>
+                <p>We're here to help with all your metal engineering needs</p>
+            </div>
+        </section>
+
+        <!-- Contact Information Section -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Contact Information</h2>
+                    <p>Reach out to us through any of the following channels</p>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt" style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                        <h3>Our Location</h3>
+                        <p id="address-text">123 Industrial Area, Mumbai, Maharashtra 400001</p>
+                        <div style="margin-top: 1rem;">
+                            <a href="#" class="btn" id="get-directions-btn" style="width: 100%;">
+                                <i class="fas fa-directions"></i> Get Directions
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-phone-alt" style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                        <h3>Call Us</h3>
+                        <p id="phone-text">+91 98765 43210</p>
+                        <div style="margin-top: 1rem;">
+                            <a href="#" class="btn" id="call-now-btn" style="width: 100%;">
+                                <i class="fas fa-phone"></i> Call Now
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-envelope" style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                        <h3>Email Us</h3>
+                        <p>info@mrengineeringworks.com</p>
+                        <div style="margin-top: 1rem;">
+                            <a href="mailto:info@mrengineeringworks.com" class="btn" style="width: 100%;">
+                                <i class="fas fa-envelope"></i> Send Email
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="section" style="background-color: #f0f4f8;">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Send Us a Message</h2>
+                    <p>Fill out the form below and we'll get back to you soon</p>
+                </div>
+                <div style="max-width: 800px; margin: 0 auto;">
+                    <form id="contact-form" class="contact-form" onsubmit="window.MREngineering.handleContactForm(event)">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Enter subject">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Tell us about your requirements or inquiry" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <button type="submit" class="btn" style="width: 100%;">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- WhatsApp Section -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Quick Contact via WhatsApp</h2>
+                    <p>For immediate assistance, contact us on WhatsApp</p>
+                </div>
+                <div style="text-align: center;">
+                    <div style="background: white; padding: 2rem; border-radius: 8px; box-shadow: var(--shadow); max-width: 600px; margin: 0 auto;">
+                        <i class="fab fa-whatsapp" style="font-size: 4rem; color: #25d366; margin-bottom: 1rem;"></i>
+                        <h3 style="margin-bottom: 1rem; color: var(--primary-color);">Chat with Us on WhatsApp</h3>
+                        <p style="margin-bottom: 2rem; line-height: 1.6;">Get instant responses to your queries. Our team is available to assist you with product information, pricing, and order details.</p>
+                        <button class="btn" style="background: #25d366; border: none; padding: 1.5rem 3rem; font-size: 1.2rem;" onclick="window.MREngineering.initiateWhatsAppOrder()">
+                            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Business Hours Section -->
+        <section class="section" style="background-color: #f8f9fa;">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Business Hours</h2>
+                </div>
+                <div style="max-width: 600px; margin: 0 auto;">
+                    <div style="background: white; padding: 2rem; border-radius: 8px; box-shadow: var(--shadow);">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2rem;">
+                            <div style="text-align: center; padding: 1rem; border: 1px solid #e9ecef; border-radius: 4px;">
+                                <h4 style="margin-bottom: 0.5rem; color: var(--primary-color);">Monday - Friday</h4>
+                                <p style="margin: 0;">9:00 AM - 6:00 PM</p>
+                            </div>
+                            <div style="text-align: center; padding: 1rem; border: 1px solid #e9ecef; border-radius: 4px;">
+                                <h4 style="margin-bottom: 0.5rem; color: var(--primary-color);">Saturday</h4>
+                                <p style="margin: 0;">10:00 AM - 2:00 PM</p>
+                            </div>
+                            <div style="text-align: center; padding: 1rem; border: 1px solid #e9ecef; border-radius: 4px;">
+                                <h4 style="margin-bottom: 0.5rem; color: var(--primary-color);">Sunday</h4>
+                                <p style="margin: 0;">Closed</p>
+                            </div>
+                            <div style="text-align: center; padding: 1rem; border: 1px solid #e9ecef; border-radius: 4px;">
+                                <h4 style="margin-bottom: 0.5rem; color: var(--primary-color);">Holidays</h4>
+                                <p style="margin: 0;">Closed</p>
+                            </div>
+                        </div>
+                        <div style="text-align: center;">
+                            <p style="color: #666; font-style: italic;">Note: WhatsApp support available 24/7 for urgent inquiries</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>MR Engineering Works</h3>
+                <p>Your trusted partner for precision metal engineering solutions. Quality, reliability, and service guaranteed.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <div class="footer-links">
+                    <a href="/">Home</a>
+                    <a href="/products">Products</a>
+                    <a href="/about">About Us</a>
+                    <a href="/contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span id="footer-address">123 Industrial Area, Mumbai</span></p>
+                <p><i class="fas fa-phone"></i> <span id="footer-phone">+91 98765 43210</span></p>
+                <p><i class="fas fa-envelope"></i> info@mrengineeringworks.com</p>
+            </div>
+        </div>
+        <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.2);">
+            <p>&copy; 2024 MR Engineering Works. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="#" class="whatsapp-btn" title="Order on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="/js/main.js"></script>
+    <script>
+        // Update contact information from settings
+        async function updateContactInformation() {
+            try {
+                const settings = JSON.parse(localStorage.getItem('settings') || '{}');
+                
+                // Update address
+                const addressElements = document.querySelectorAll('#address-text');
+                addressElements.forEach(el => {
+                    if (el && settings.address) {
+                        el.textContent = settings.address;
+                    }
+                });
+
+                // Update phone
+                const phoneElements = document.querySelectorAll('#phone-text');
+                phoneElements.forEach(el => {
+                    if (el && settings.phone) {
+                        el.textContent = settings.phone;
+                    }
+                });
+
+                // Update call now button
+                const callNowBtn = document.getElementById('call-now-btn');
+                if (callNowBtn && settings.phone) {
+                    callNowBtn.href = `tel:${settings.phone}`;
+                }
+
+                // Update get directions button
+                const getDirectionsBtn = document.getElementById('get-directions-btn');
+                if (getDirectionsBtn && settings.address) {
+                    const encodedAddress = encodeURIComponent(settings.address);
+                    getDirectionsBtn.href = `https://maps.google.com/maps?q=${encodedAddress}`;
+                }
+
+                // Update footer contact information
+                const footerAddress = document.getElementById('footer-address');
+                const footerPhone = document.getElementById('footer-phone');
+                
+                if (footerAddress && settings.address) {
+                    footerAddress.textContent = settings.address;
+                }
+
+                if (footerPhone && settings.phone) {
+                    footerPhone.textContent = settings.phone;
+                }
+            } catch (error) {
+                console.error('Error updating contact information:', error);
+            }
+        }
+
+        // Call updateContactInformation after settings are loaded
+        document.addEventListener('DOMContentLoaded', updateContactInformation);
+    </script>
+</body>
+</html>
